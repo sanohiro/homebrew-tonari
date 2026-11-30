@@ -1,9 +1,9 @@
 class Tonari < Formula
   desc "Bash-compatible shell with interactive history and completion"
   homepage "https://github.com/sanohiro/tonari-shell"
-  url "https://github.com/sanohiro/tonari-shell/releases/download/v0.1.0/tonari-0.1.0-macos-arm64.tar.gz"
-  version "0.1.0"
-  sha256 "1d5e6e7ad987f0dc0c08e14c38b1abe3e146f36673c4ead51c54a30b5bbe7992"
+  url "https://github.com/sanohiro/tonari-shell/releases/download/v0.2.0/tonari-0.2.0-macos-arm64.tar.gz"
+  version "0.2.0"
+  sha256 "54646d087d9563747bdd470dc0800686b7938708fe4786cc138e8f3e0227fc98"
   license "MIT"
 
   depends_on :macos
@@ -16,7 +16,7 @@ class Tonari < Formula
   end
 
   test do
-    assert_equal "tonari 0.1.0", shell_output("#{bin}/tonari --version").strip
+    assert_equal "tonari 0.2.0", shell_output("#{bin}/tonari --version").strip
     assert_equal "42", shell_output("#{bin}/tonari --noprofile --norc -c 'echo $((6*7))'").strip
   end
 end
